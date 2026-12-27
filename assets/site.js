@@ -66,3 +66,24 @@
     });
   }
 })();
+(function () {
+  function pickRandom() {
+    var nodes = document.querySelectorAll("img[data-cat-pool]");
+    for (var i = 0; i < nodes.length; i++) {
+      var img = nodes[i];
+      try {
+        var pool = JSON.parse(img.getAttribute("data-cat-pool") || "[]");
+        if (!Array.isArray(pool) || pool.length < 2) continue;
+        var cur = img.getAttribute("src");
+        var choices = pool.filter(function (u) { return u && u !== cur; });
+        if (!choices.length) choices = pool;
+        var next = choices[Math.floor(Math.random() * choices.length)];
+        var pre = new Image();
+        pre.onload = (function (node, url) { return function () { node.src = url; }; })(img, next);
+        pre.src = next;
+      } catch (e) {}
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", pickRandom);
+  else pickRandom();
+})();

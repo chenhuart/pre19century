@@ -289,3 +289,62 @@ html[data-theme="light"] .s-story-hero:after{
   .legal-nav a{min-height:34px;padding:5px 10px;font-size:11.5px}
   .legal-table-meta{flex-direction:column;align-items:flex-start}
 }
+
+/* ---------- Round 22: random category/section images ---------- */
+.cat-pic{display:block;position:relative;overflow:hidden;background:#1b1814;line-height:0}
+.cat-pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.dir-card{overflow:hidden}
+.dir-card .cat-pic{height:112px;margin:-12px -13px 8px;border-bottom:1px solid var(--line)}
+.atl-index .dir-card .cat-pic,.atl-kb-grid .dir-card .cat-pic{margin:-12px -13px 8px}
+.dir-card:hover .cat-pic img{transform:scale(1.04)}
+.hub-cover{height:clamp(150px,23vw,270px);margin:16px 0 20px;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.atl-index .portal-card,.portal-card{overflow:hidden}
+.portal-pic{height:132px;margin:-17px -17px 4px;border-bottom:1px solid var(--line)}
+.atl-index .portal-pic{height:124px;margin:-16px -16px 6px}
+.atl-theme,.atl-vol{overflow:hidden}
+.theme-pic{height:128px;margin:-15px -15px 10px;border-bottom:1px solid var(--line)}
+.vol-pic{height:122px;margin:-15px -15px 10px;border-bottom:1px solid var(--line)}
+.atl-evo-node{overflow:hidden;justify-content:flex-start}
+.evo-pic{height:62px;margin:-8px -10px 5px;border-bottom:1px solid var(--line)}
+.atl-mv-card{overflow:hidden}
+.mv-pic{height:96px;margin:-10px -11px 5px;border-bottom:1px solid var(--line)}
+.atl-era-card{overflow:hidden}
+.era-pic{height:104px;margin:-12px -13px 6px;border-bottom:1px solid var(--line)}
+.atl-pt-node{overflow:hidden}
+.pt-pic{grid-column:1/-1;height:64px;margin:-10px -11px 6px;border-bottom:1px solid var(--line)}
+.atl-proc-node{overflow:hidden}
+.proc-pic{height:68px;margin:-10px -11px 4px;border-bottom:1px solid var(--line)}
+.atl-lane-col{overflow:hidden}
+.lane-pic{height:88px;margin:-12px -11px 9px;border-bottom:1px solid var(--line)}
+.atl-stage{overflow:hidden;justify-content:flex-start}
+.stage-pic{height:64px;margin:-10px -11px 4px;border-bottom:1px solid var(--line)}
+.atl-door{overflow:hidden}
+.door-pic{height:86px;margin:-13px -13px 6px;border-bottom:1px solid var(--line)}
+.atl-learn{overflow:hidden}
+.learn-pic{height:82px;margin:-12px -13px 6px;border-bottom:1px solid var(--line)}
+.atl-era-chip{overflow:hidden;padding:6px 12px 6px 6px}
+.atl-era-chip .chip-pic{width:40px;height:40px;flex:none;border-radius:999px;border:1px solid var(--line)}
+.atl-era-chip .chip-pic img{width:100%;height:100%}
+.atl-tl-pic{border:1px solid var(--line);border-radius:9px}
+@media(max-width:899px){
+  .dir-card .cat-pic{height:116px}
+  .hub-cover{height:clamp(130px,26vw,200px);margin:12px 0 16px}
+  .portal-pic,.atl-index .portal-pic{height:112px}
+  .theme-pic,.vol-pic{height:112px}
+  .era-pic{height:92px}
+  .pt-pic{height:56px}
+  .proc-pic,.stage-pic{height:58px}
+  .door-pic,.learn-pic{height:70px}
+  .lane-pic{height:76px}
+}
+@media(max-width:560px){
+  .dir-card .cat-pic{height:120px}
+  .hub-cover{height:150px}
+  .atl-evo-node{min-height:0}
+  .atl-era-chip{gap:7px}
+  .atl-era-chip .chip-pic{width:36px;height:36px}
+}
+
+/* AI guide section covers are illustrations/diagrams: show them whole on a quiet ground */
+[data-site="ai"] .hub-cover{height:clamp(150px,21vw,230px);background:#0b0a09;display:flex;align-items:center;justify-content:center}
+[data-site="ai"] .hub-cover img{object-fit:contain}
