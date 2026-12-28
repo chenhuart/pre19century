@@ -2,7 +2,7 @@
  "century": "pre19century",
  "collection": "paintings",
  "base_url": "https://pre19century.chenhua.net",
- "count": 666,
+ "count": 665,
  "images": [
   {
    "id": "gu-kaizhi-admonitions-scroll-400",
@@ -12428,31 +12428,6 @@
    "topic": "面孔",
    "curation_theme": "人物与自我",
    "primary": true
-  },
-  {
-   "id": "portrait-of-a-woman-1620-detail-left",
-   "title": "《妇女肖像》",
-   "title_en": "Portrait of a Woman",
-   "year": 1620,
-   "date_label": "1620s",
-   "collection": "paintings",
-   "content_type": "painting",
-   "decade": "1620s",
-   "path": "paintings/1620s/portrait-of-a-woman-1620-3e9b432a-detail.jpg",
-   "url": "https://pre19century.chenhua.net/paintings/1620s/portrait-of-a-woman-1620-3e9b432a-detail.jpg",
-   "preview_url": "/next/images/pre19century/paintings/1620s/portrait-of-a-woman-1620-3e9b432a-detail.jpg",
-   "thumb_url": "https://pre19century.chenhua.net/thumbs/paintings/1620s/portrait-of-a-woman-1620-3e9b432a-detail.jpg",
-   "thumb_preview_url": "/next/images/pre19century/thumbs/paintings/1620s/portrait-of-a-woman-1620-3e9b432a-detail.jpg",
-   "detail_collection": "paintings",
-   "detail_slug": "portrait-of-a-woman-1620",
-   "sha256": "3e9b432a2af25f399da1a4a868174ddc5a01c6cd44701a58b1eebc69a9851c6c",
-   "bytes": 249019,
-   "width": 1350,
-   "height": 1600,
-   "region": "欧洲",
-   "topic": "面孔",
-   "curation_theme": "人物与自我",
-   "primary": false
   },
   {
    "id": "artemisia-judith-1620",
