@@ -74,12 +74,18 @@
       try {
         var pool = JSON.parse(img.getAttribute("data-cat-pool") || "[]");
         if (!Array.isArray(pool) || pool.length < 2) continue;
+        var alts = null;
+        try { alts = JSON.parse(img.getAttribute("data-cat-alt-pool") || "null"); } catch (e) { alts = null; }
         var cur = img.getAttribute("src");
-        var choices = pool.filter(function (u) { return u && u !== cur; });
-        if (!choices.length) choices = pool;
-        var next = choices[Math.floor(Math.random() * choices.length)];
+        var choices = [];
+        for (var j = 0; j < pool.length; j++) if (pool[j] && pool[j] !== cur) choices.push(j);
+        if (!choices.length) { for (var k = 0; k < pool.length; k++) if (pool[k]) choices.push(k); }
+        if (!choices.length) continue;
+        var pick = choices[Math.floor(Math.random() * choices.length)];
+        var next = pool[pick];
+        var nextAlt = (alts && typeof alts[pick] === "string") ? alts[pick] : "";
         var pre = new Image();
-        pre.onload = (function (node, url) { return function () { node.src = url; }; })(img, next);
+        pre.onload = (function (node, url, alt) { return function () { node.src = url; if (alt) node.setAttribute("alt", alt); }; })(img, next, nextAlt);
         pre.src = next;
       } catch (e) {}
     }
