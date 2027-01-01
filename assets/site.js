@@ -93,3 +93,25 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", pickRandom);
   else pickRandom();
 })();
+
+/* Round 50 — explicit (sexual-act) records: the image is blurred until the reader chooses to reveal it */
+(function () {
+  function bindSensitive() {
+    var figs = document.querySelectorAll("[data-sens-figure]");
+    for (var i = 0; i < figs.length; i++) {
+      (function (fig) {
+        var btn = fig.querySelector("[data-sens-reveal]");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          var shown = fig.classList.toggle("is-revealed");
+          btn.setAttribute("aria-pressed", shown ? "true" : "false");
+          var en = (document.documentElement.getAttribute("data-lang") || "zh") === "en";
+          if (shown) btn.textContent = en ? "Hide image" : "隐藏原图";
+          else btn.textContent = en ? "Show image" : "显示原图";
+        });
+      })(figs[i]);
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bindSensitive);
+  else bindSensitive();
+})();

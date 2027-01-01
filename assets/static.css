@@ -348,3 +348,21 @@ html[data-theme="light"] .s-story-hero:after{
 /* AI guide section covers are illustrations/diagrams: show them whole on a quiet ground */
 [data-site="ai"] .hub-cover{height:clamp(150px,21vw,230px);background:#0b0a09;display:flex;align-items:center;justify-content:center}
 [data-site="ai"] .hub-cover img{object-fit:contain}
+
+
+/* Round 50 — sensitive (nudity / erotic art) notices, badges and blur veil */
+.s-sensbar{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin:16px 0 4px;padding:10px 14px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;background:var(--surface2);color:var(--text);font-size:12.5px;line-height:1.7}
+.s-sensbar b{color:var(--accent);font-weight:600;letter-spacing:.04em;white-space:nowrap}
+.s-sensbar span{color:var(--muted);flex:1 1 220px}
+.s-sensbar.is-explicit{border-left-color:#b4553c}
+.s-sensbar.is-explicit b{color:#c96a4f}
+.rec-sens{display:inline-block;margin:0 0 3px;padding:0 6px;border:1px solid var(--line);border-radius:4px;font-style:normal;font-size:9px;line-height:16px;letter-spacing:.06em;color:var(--accent);background:var(--surface2)}
+.rec-sens-x{color:#c96a4f;border-color:#b4553c}
+.k-sens{display:inline-block;margin-right:6px;padding:0 5px;border:1px solid var(--line);border-radius:4px;font-size:9px;line-height:15px;letter-spacing:.05em;color:var(--accent);vertical-align:1px}
+.s-figure.is-explicit .sens-media{position:relative;overflow:hidden;background:var(--pic-bg)}
+.s-figure.is-explicit .sens-img{display:block;width:100%;max-height:76vh;object-fit:contain;margin:0 auto;filter:blur(32px) saturate(.85);transform:scale(1.08);transition:filter .25s ease,transform .25s ease;user-select:none;-webkit-user-drag:none}
+.s-figure.is-explicit .sens-veil{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center;background:rgba(13,12,11,.32);color:#f3eee4}
+.s-figure.is-explicit .sens-veil span{font-size:11px;letter-spacing:.08em;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+.s-figure.is-explicit.is-revealed .sens-img{filter:none;transform:none;user-select:auto}
+.s-figure.is-explicit.is-revealed .sens-veil{top:auto;bottom:10px;left:auto;right:10px;background:none;padding:0;display:block}
+.s-figure.is-explicit.is-revealed .sens-veil span{display:none}
